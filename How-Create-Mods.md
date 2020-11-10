@@ -28,8 +28,6 @@ import core
 mod = mod.ModBuilder("ModFolder")
 mod.setConfiguration(gameVersion='4.08', modName="ModName!", modAuthor="AuthorName!") #'modVersion, modDescription, modTags, modPreview, modId, authorId' for GUI edition
 mod.build()  
-
+```  
 **If you are going to publish a mod, then you need to delete all folders inside your mod.**
 ![1](https://github.com/Farbigoz/BrawlhallaModloaderCore/blob/master/wiki/images/EportToBmlswf-7.png)  
-
-```
