@@ -15,8 +15,8 @@ Example: ```BrawlhallaModloaderCore\Mods\ModFolder\Gfx_Dragon```
 2. ![2](https://github.com/Farbigoz/BrawlhallaModloaderCore/blob/master/wiki/images/EportToBmlswf-2.png)
 3. ![3](https://github.com/Farbigoz/BrawlhallaModloaderCore/blob/master/wiki/images/EportToBmlswf-3.png)
 4. ![4](https://github.com/Farbigoz/BrawlhallaModloaderCore/blob/master/wiki/images/EportToBmlswf-4.png)
-#### Result: ```BrawlhallaModloaderCore\Mods\ModsFolder\Gfx_Dragon\shapes\17.bmlswf```
+``` Result: BrawlhallaModloaderCore\Mods\ModsFolder\Gfx_Dragon\shapes\17.bmlswf```
 - If you replaced a shape with an image:
 1. ![1](https://github.com/Farbigoz/BrawlhallaModloaderCore/blob/master/wiki/images/EportToBmlswf-5.png)
 2. ![1](https://github.com/Farbigoz/BrawlhallaModloaderCore/blob/master/wiki/images/EportToBmlswf-6.png)
-#### Result: ```BrawlhallaModloaderCore\Mods\ModsFolder\Gfx_Dragon\images\1061.bmlswf```
+``` Result: BrawlhallaModloaderCore\Mods\ModsFolder\Gfx_Dragon\images\1061.bmlswf```
