@@ -7,7 +7,7 @@ To create mods you need an updated version of FFDec
 
 - Create mod folder on 'Mods\'.
 - Create modified swf folder.
-
+  
 Example: ```BrawlhallaModloaderCore\Mods\ModFolder\Gfx_Dragon```
 
 ### Export Shape
@@ -20,6 +20,12 @@ Result: ```BrawlhallaModloaderCore\Mods\ModsFolder\Gfx_Dragon\shapes\17.bmlswf``
 1. ![1](https://github.com/Farbigoz/BrawlhallaModloaderCore/blob/master/wiki/images/EportToBmlswf-5.png)
 2. ![1](https://github.com/Farbigoz/BrawlhallaModloaderCore/blob/master/wiki/images/EportToBmlswf-6.png)  
 Result: ```BrawlhallaModloaderCore\Mods\ModsFolder\Gfx_Dragon\images\1061.bmlswf```
+
+### Modified files (.png, .jpg, .mp3)
+- Create a folder with any name in your mod  
+```ModsFolder\Backgrounds```
+- Copy the modified file to this folder
+```ModsFolder\Backgrounds\BG_Stadium.jpg```
 
 ## Build mod
 ```python
