@@ -24,8 +24,10 @@ Result: ```BrawlhallaModloaderCore\Mods\ModsFolder\Gfx_Dragon\images\1061.bmlswf
 ### Modified files (.png, .jpg, .mp3)
 - Create a folder with any name in your mod  
 ```ModsFolder\Backgrounds```
-- Copy the modified file to this folder
-```ModsFolder\Backgrounds\BG_Stadium.jpg```
+- Copy the modified file to this folder  
+```ModsFolder\Backgrounds\BG_Stadium.jpg```  
+![1](https://github.com/Farbigoz/BrawlhallaModloaderCore/blob/master/wiki/images/EportToBmlswf-8.png)  
+- When building the mod, these files will be packed in a pack.zip
 
 ## Build mod
 ```python
