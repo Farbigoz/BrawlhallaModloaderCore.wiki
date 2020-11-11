@@ -60,7 +60,9 @@ Result: ```BrawlhallaModloaderCore\Mods\ModFolder\Gfx_Dragon\sripts\a_Jaw_Dragon
 ```Mods\ModFolder\Backgrounds```
 - Copy the modified file to this folder  
 ```Mods\ModFolder\Backgrounds\BG_Stadium.jpg```  
+  
 ![1](https://github.com/Farbigoz/BrawlhallaModloaderCore/blob/master/wiki/images/Modified-bg-1.png)  
+  
 - When building the mod, these files will be packed in a pack.zip
 
 ## Build mod
